@@ -4,11 +4,6 @@ Play, Make and share interactive stories.
 <img width="1080" height="2340" alt="Screenshot_20261211_042758" src="https://github.com/user-attachments/assets/9e6edb90-33b7-4ab4-a3e1-7663257578a1" />
 
 
-<img width="1080" height="2340" alt="Screenshot_20261211_042812" src="https://github.com/user-attachments/assets/b6407a8b-51a2-4964-bca3-ecb91ef59a0b" />
-
-<img width="1080" height="2340" alt="Screenshot_20261211_042758" src="https://github.com/user-attachments/assets/e830ab26-db1f-406c-935e-a76a4a99c29d" />
-
-
 Disclaimer: Vibeslop
 
 Write and play choice-based stories on your phone. Write scenes, link them with choices, and let those choices raise or lower stats like Hunger or Humanity. Then switch to Player mode and the editor disappears: it's just you, the story and the choices. There's even a small AI that runs on the phone itself to help you write when you're stuck. No internet needed once it's downloaded. It's like Choice of Games, but you're the one writing it, on ya phone!
